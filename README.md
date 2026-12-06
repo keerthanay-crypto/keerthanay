@@ -44,7 +44,7 @@ Learning guitar has strengthened my creativity and perseverance. It has taught m
 
 **Non-Profit Organisations**
 
-Working with different non-profit organisations has broadened my perspective on society and strengthened my sense of empathy, responsibility, and gratitude. It has taught me the importance of understanding different people's challenges, contributing to meaningful causes, and recognising that even small efforts can create a positive impact. The experience has made me more socially aware, compassionate, and committed to using my abilities to make a difference in the community.
+Working with different non-profit organisations has broadened my perspective on society and strengthened my sense of empathy and gratitude. It has taught me the importance of understanding different people's challenges, contributing to meaningful causes, and recognising that even small efforts can create a positive impact. The experience has made me more socially aware, compassionate, and committed to using my abilities to make a difference in the community.
 
 
 
