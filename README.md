@@ -7,11 +7,7 @@
 ---
 
 ## 📊 Academic Marks
-| Subject / Semester | Marks / CGPA | Year |
-| :--- | :--- | :--- |
-| Semester 1 | 8.8 CGPA | 2024 |
-| Semester 2 | 9.1 CGPA | 2025 |
-| Class 12 (Intermediate) | 92% | 2023 |
+Class X CBSE Score
 
 ---
 
