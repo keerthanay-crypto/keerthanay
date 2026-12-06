@@ -1,4 +1,4 @@
-# Hey! I am Keerthana Yarakaraju
+ # Hey! I am Keerthana Yarakaraju
 
 ## ABOUT ME
 
@@ -28,7 +28,7 @@ I believe sports have taught me lessons that extend far beyond the playing field
 
 Playing badminton since childhood and taking part in tournaments has played an important role in shaping the person I am today. What began as a sport I enjoyed gradually became a learning experience that taught me discipline, patience and consistency.Years of playing have helped me understand that improvement comes through regular practice, learning from mistakes, and never giving up, even when progress seems slow. It has taught me how to handle pressure and make quick decisions and stay focused.
 
-**Skating**
+**Skating⛸️**
 
 Learning skating has helped me develop confidence and balance. It taught me to overcome the fear of falling, get back up after setbacks, and keep pushing myself beyond my comfort zone. It shaped me into a more determined individual.
 
