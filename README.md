@@ -24,6 +24,8 @@ I believe sports have taught me lessons that extend far beyond the playing field
 Badminton 🏸 
 Playing badminton since childhood has played an important role in shaping the person I am today. What began as a sport I enjoyed gradually became a learning experience that taught me discipline, patience and consistency.Years of playing have helped me understand that improvement comes through regular practice, learning from mistakes, and never giving up, even when progress seems slow. It has taught me how to handle pressure and make quick decisions and stay focused.
 
+--- 
+
 ## EXTRA-CURRICULAR ACTIVITIES
 
 Guitar🎸 
