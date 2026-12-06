@@ -1,8 +1,8 @@
 # Hi there! 👋 Welcome to my profile
 
 ## About me
-* **Name:** [Your Name / Team Name]
-* **Education:** [Your School/College Name, e.g., B.Tech CSE]
+* **Name:** [Keerthana Yarakaraju]
+* **Education:** [Your School/College Name,
 * **Location:** Hyderabad, India
 * **Bio:** [Write 2–3 short lines about what you are learning or building]
 
