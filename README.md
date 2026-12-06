@@ -7,7 +7,9 @@
 ---
 
 ## 📊 Academic Marks
+
 Class X CBSE Score
+
 
 ---
 
