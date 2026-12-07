@@ -1,5 +1,5 @@
-git remote-get URL origin
- # Hey, I'm Keerthana Yarakaraju
+
+# Hey, I'm Keerthana Yarakaraju
 
 ## ABOUT ME
 
