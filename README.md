@@ -1,4 +1,3 @@
-
 # Hey, I'm Keerthana Yarakaraju
 
 ## ABOUT ME
