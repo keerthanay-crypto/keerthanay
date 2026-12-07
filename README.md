@@ -42,7 +42,7 @@ Learning skating has helped me develop confidence and balance. It taught me to o
 
 Learning guitar has strengthened my creativity and perseverance. It has taught me the value of consistent effort and learning from mistakes. Beyond music, it has given me a creative outlet for self-expression and encouraged me to explore my interests beyond academics, helping me develop a more balanced and open-minded approach to learning.
 
-**Non-Profit Organisations**
+**Non-Profit Organisations🌎**
 
 Working with different non-profit organisations has broadened my perspective on society and strengthened my sense of empathy and gratitude. It has taught me the importance of understanding different people's challenges, contributing to meaningful causes, and recognising that even small efforts can create a positive impact. The experience has made me more socially aware, compassionate, and committed to using my abilities to make a difference in the community.
 
